@@ -282,7 +282,143 @@ document.querySelector('#app').innerHTML = `
   </div>
 
 </section>
+
+<!-- Section Contact -->
+<section id="contact" class="max-w-7xl mx-auto px-6 py-16">
+  <div class="text-center mb-12">
+    <h2 class="text-3xl md:text-4xl font-bold text-gray-900 dark:text-white">
+      Contactez-nous
+    </h2>
+    <p class="mt-4 text-gray-600 dark:text-gray-400">
+      Une question sur un produit ou une commande ? Envoyez-nous un message.
+    </p>
+  </div>
+
+  <div class="max-w-2xl mx-auto bg-white dark:bg-gray-900 rounded-2xl shadow-sm dark:shadow-none
+              border border-gray-200 dark:border-gray-800 p-6 sm:p-8 transition-colors duration-300">
+    <form id="contact-form" novalidate class="space-y-6">
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+        <!-- Nom -->
+        <div>
+          <label for="contact-name" class="block text-sm font-medium text-gray-700 dark:text-gray-200 mb-2">
+            Nom complet *
+          </label>
+          <input
+            id="contact-name"
+            name="name"
+            type="text"
+            required
+            placeholder="Ex. Camille Dupont"
+            class="w-full rounded-lg border border-gray-300 dark:border-gray-700
+                   bg-white dark:bg-gray-800 px-4 py-2.5 text-gray-900 dark:text-gray-100
+                   placeholder:text-gray-400 dark:placeholder:text-gray-500
+                   focus:border-indigo-500 focus:outline-none focus:ring-2 focus:ring-indigo-500/30
+                   transition-colors duration-200"
+          >
+        </div>
+
+        <!-- Email -->
+        <div>
+          <label for="contact-email" class="block text-sm font-medium text-gray-700 dark:text-gray-200 mb-2">
+            Adresse e-mail *
+          </label>
+          <input
+            id="contact-email"
+            name="email"
+            type="email"
+            required
+            placeholder="camille@exemple.fr"
+            class="w-full rounded-lg border border-gray-300 dark:border-gray-700
+                   bg-white dark:bg-gray-800 px-4 py-2.5 text-gray-900 dark:text-gray-100
+                   placeholder:text-gray-400 dark:placeholder:text-gray-500
+                   focus:border-indigo-500 focus:outline-none focus:ring-2 focus:ring-indigo-500/30
+                   transition-colors duration-200"
+          >
+        </div>
+      </div>
+
+      <!-- Sujet -->
+      <div>
+        <label for="contact-subject" class="block text-sm font-medium text-gray-700 dark:text-gray-200 mb-2">
+          Sujet
+        </label>
+        <select
+          id="contact-subject"
+          name="subject"
+          class="w-full rounded-lg border border-gray-300 dark:border-gray-700
+                 bg-white dark:bg-gray-800 px-4 py-2.5 text-gray-900 dark:text-gray-100
+                 focus:border-indigo-500 focus:outline-none focus:ring-2 focus:ring-indigo-500/30
+                 transition-colors duration-200"
+        >
+          <option value="commande">Question sur une commande</option>
+          <option value="produit">Information produit</option>
+          <option value="retour">Retour ou échange</option>
+          <option value="autre">Autre demande</option>
+        </select>
+      </div>
+
+      <!-- Message -->
+      <div>
+        <label for="contact-message" class="block text-sm font-medium text-gray-700 dark:text-gray-200 mb-2">
+          Message *
+        </label>
+        <textarea
+          id="contact-message"
+          name="message"
+          rows="4"
+          required
+          placeholder="Écrivez votre message (10 caractères minimum)..."
+          class="w-full rounded-lg border border-gray-300 dark:border-gray-700
+                 bg-white dark:bg-gray-800 px-4 py-2.5 text-gray-900 dark:text-gray-100
+                 placeholder:text-gray-400 dark:placeholder:text-gray-500
+                 focus:border-indigo-500 focus:outline-none focus:ring-2 focus:ring-indigo-500/30
+                 transition-colors duration-200 resize-y"
+        ></textarea>
+      </div>
+
+      <!-- Checkbox -->
+      <div class="flex items-start gap-3">
+        <input
+          id="contact-consent"
+          name="consent"
+          type="checkbox"
+          required
+          class="mt-1 size-4 rounded border-gray-300 dark:border-gray-600 accent-indigo-600
+                 focus-visible:ring-2 focus-visible:ring-indigo-500"
+        >
+        <label for="contact-consent" class="text-sm text-gray-600 dark:text-gray-300">
+          J'accepte que mes informations soient utilisées pour traiter ma demande. *
+        </label>
+      </div>
+
+      <!-- Retour visuel -->
+      <div id="contact-feedback" role="status" aria-live="polite" class="hidden rounded-lg p-4 text-sm font-medium"></div>
+
+      <!-- Bouton d'envoi -->
+      <button
+        type="submit"
+        class="w-full sm:w-auto bg-indigo-600 dark:bg-indigo-500 text-white font-medium px-8 py-3 rounded-lg
+               hover:bg-indigo-700 dark:hover:bg-indigo-600
+               focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 focus-visible:ring-offset-2 dark:focus-visible:ring-offset-gray-900
+               active:scale-95 transition-all duration-200 cursor-pointer"
+      >
+        Envoyer le message
+      </button>
+    </form>
+  </div>
+</section>
   </main>
+
+  <footer class="bg-white dark:bg-gray-900 border-t border-gray-200 dark:border-gray-800 transition-colors duration-300">
+    <div class="max-w-7xl mx-auto px-6 py-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-sm text-gray-600 dark:text-gray-400">
+      <p>&copy; 2026 Shoply. Tous droits réservés.</p>
+      <div class="flex gap-6">
+        <a href="#" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">Accueil</a>
+        <a href="#produits" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">Boutique</a>
+        <a href="#contact" class="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">Contact</a>
+      </div>
+    </div>
+  </footer>
 `;
 
 const menuButton = document.querySelector('#menu-button')
@@ -301,7 +437,7 @@ const themeIcon = document.querySelector('#theme-icon')
 
 const updateThemeUI = () => {
   const isDark = document.documentElement.classList.contains('dark')
-  themeIcon.textContent = isDark ? '☀️' : '🌙'
+  themeIcon.textContent = isDark ? '☀︎' : '⏾'
   themeToggle.setAttribute(
     'aria-label',
     isDark ? 'Activer le mode clair' : 'Activer le mode sombre'
@@ -314,4 +450,45 @@ themeToggle.addEventListener('click', () => {
   const isDark = document.documentElement.classList.toggle('dark')
   localStorage.setItem('theme', isDark ? 'dark' : 'light')
   updateThemeUI()
+})
+
+// Validation et soumission du formulaire de contact
+const contactForm = document.querySelector('#contact-form')
+const contactFeedback = document.querySelector('#contact-feedback')
+
+contactForm.addEventListener('submit', (event) => {
+  event.preventDefault()
+
+  const name = contactForm.elements.name.value.trim()
+  const email = contactForm.elements.email.value.trim()
+  const message = contactForm.elements.message.value.trim()
+  const consent = contactForm.elements.consent.checked
+  const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
+
+  const showFeedback = (text, isError) => {
+    contactFeedback.textContent = text
+    contactFeedback.className = isError
+      ? 'rounded-lg p-4 text-sm font-medium bg-red-50 text-red-700 border border-red-200 dark:bg-red-950/50 dark:text-red-300 dark:border-red-900'
+      : 'rounded-lg p-4 text-sm font-medium bg-emerald-50 text-emerald-700 border border-emerald-200 dark:bg-emerald-950/50 dark:text-emerald-300 dark:border-emerald-900'
+  }
+
+  if (!name) {
+    showFeedback('Veuillez renseigner votre nom complet.', true)
+    return
+  }
+  if (!emailRegex.test(email)) {
+    showFeedback('Veuillez saisir une adresse e-mail valide.', true)
+    return
+  }
+  if (message.length < 10) {
+    showFeedback('Votre message doit contenir au moins 10 caractères.', true)
+    return
+  }
+  if (!consent) {
+    showFeedback('Veuillez accepter le traitement de vos informations.', true)
+    return
+  }
+
+  showFeedback('Merci ! Votre message a bien été envoyé.', false)
+  contactForm.reset()
 })
