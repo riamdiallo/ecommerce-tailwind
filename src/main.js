@@ -117,8 +117,9 @@ document.querySelector('#app').innerHTML = `
 
 </section>
 
+
 <!-- Section Nos produits -->
-<section id="produitsgit pull origin main" class="max-w-7xl mx-auto px-6 py-16">
+<section id="produits" class="max-w-7xl mx-auto px-6 py-16">
 
   <div class="text-center mb-12">
     <h2 class="text-3xl md:text-4xl font-bold text-gray-900 dark:text-white">
@@ -133,154 +134,143 @@ document.querySelector('#app').innerHTML = `
   <!-- Grille des produits -->
   <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
 
-      <!-- Produit 1 -->
-<article class="bg-white dark:bg-gray-900 rounded-2xl shadow-sm dark:shadow-none
-                border border-transparent dark:border-gray-800 overflow-hidden
-                group hover:shadow-lg dark:hover:border-gray-700 transition-all duration-300">
+    <!-- Produit 1 -->
+    <article class="bg-white dark:bg-gray-900 rounded-2xl shadow-sm dark:shadow-none
+                    border border-transparent dark:border-gray-800 overflow-hidden
+                    group hover:shadow-lg dark:hover:border-gray-700 transition-all duration-300">
 
-  <div class="bg-gray-100 dark:bg-gray-800 overflow-hidden">
-    <img
-      src="/images/produits/sac.png"
-      alt="Sac à main beige"
-      class="w-full h-64 object-cover group-hover:scale-105
-             transition-transform duration-300"
-    >
-  </div>
+      <div class="bg-gray-100 dark:bg-gray-800 overflow-hidden">
+        <img src="/images/produits/sac.png"
+             alt="Sac à main beige"
+             class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-300">
+      </div>
 
-  <div class="p-5">
-    <p class="text-sm text-indigo-600 dark:text-indigo-400 font-medium">
-      Accessoires
-    </p>
+      <div class="p-5">
+        <p class="text-sm text-indigo-600 dark:text-indigo-400 font-medium">
+          Accessoires
+        </p>
 
-    <h3 class="mt-2 text-lg font-semibold text-gray-900 dark:text-white">
-      Sac à main élégant
-    </h3>
+        <h3 class="mt-2 text-lg font-semibold text-gray-900 dark:text-white">
+          Sac à main élégant
+        </h3>
 
-    <div class="mt-4 flex justify-between items-center">
-      <span class="text-xl font-bold text-gray-900 dark:text-gray-100">49,90 €</span>
+        <div class="mt-4 flex justify-between items-center">
+          <span class="text-xl font-bold text-gray-900 dark:text-gray-100">49,90 €</span>
 
-      <button class="bg-indigo-600 dark:bg-indigo-500 text-white px-4 py-2 rounded-lg
-                     hover:bg-indigo-700 dark:hover:bg-indigo-600
-                     active:scale-95 transition-all duration-200 cursor-pointer">
-        Ajouter
-      </button>
-    </div>
-  </div>
-</article>
+          <button type="button"
+                  data-name="Sac à main élégant"
+                  data-price="49.90"
+                  class="add-to-cart bg-indigo-600 dark:bg-indigo-500 text-white px-4 py-2 rounded-lg
+                         hover:bg-indigo-700 dark:hover:bg-indigo-600 active:scale-95 transition-all duration-200 cursor-pointer">
+            Ajouter
+          </button>
+        </div>
+      </div>
+    </article>
 
+    <!-- Produit 2 -->
+    <article class="bg-white dark:bg-gray-900 rounded-2xl shadow-sm dark:shadow-none
+                    border border-transparent dark:border-gray-800 overflow-hidden
+                    group hover:shadow-lg dark:hover:border-gray-700 transition-all duration-300">
 
-         <!-- Produit 2 -->
-<article class="bg-white rounded-2xl shadow-sm overflow-hidden
-                group hover:shadow-lg transition-shadow duration-300">
+      <div class="bg-gray-100 dark:bg-gray-800 overflow-hidden">
+        <img src="/images/produits/sneakers.png"
+             alt="Sneakers blanches"
+             class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-300">
+      </div>
 
-  <div class="bg-gray-100 overflow-hidden">
-    <img
-      src="/images/produits/sneakers.png"
-      alt="Sneakers blanches"
-      class="w-full h-64 object-cover group-hover:scale-105
-             transition-transform duration-300"
-    >
-  </div>
+      <div class="p-5">
+        <p class="text-sm text-indigo-600 dark:text-indigo-400 font-medium">
+          Chaussures
+        </p>
 
-  <div class="p-5">
-    <p class="text-sm text-indigo-600 font-medium">
-      Chaussures
-    </p>
+        <h3 class="mt-2 text-lg font-semibold text-gray-900 dark:text-white">
+          Sneakers classiques
+        </h3>
 
-    <h3 class="mt-2 text-lg font-semibold text-gray-900">
-      Sneakers classiques
-    </h3>
+        <div class="mt-4 flex justify-between items-center">
+          <span class="text-xl font-bold text-gray-900 dark:text-gray-100">59,90 €</span>
 
-    <div class="mt-4 flex justify-between items-center">
-      <span class="text-xl font-bold text-gray-900">59,90 €</span>
+          <button type="button"
+                  data-name="Sneakers classiques"
+                  data-price="59.90"
+                  class="add-to-cart bg-indigo-600 dark:bg-indigo-500 text-white px-4 py-2 rounded-lg
+                         hover:bg-indigo-700 dark:hover:bg-indigo-600 active:scale-95 transition-all duration-200 cursor-pointer">
+            Ajouter
+          </button>
+        </div>
+      </div>
+    </article>
 
-      <button   data-name="Sneakers classiques"
-                data-price="59.90"
-              type ="button"
-               class="add-to-cart bg-indigo-600 text-white px-4 py-2 rounded-lg
-                     hover:bg-indigo-700 transition-colors duration-200">
-        Ajouter
-      </button>
-    </div>
-    </div>
-  </article>
+    <!-- Produit 3 -->
+    <article class="bg-white dark:bg-gray-900 rounded-2xl shadow-sm dark:shadow-none
+                    border border-transparent dark:border-gray-800 overflow-hidden
+                    group hover:shadow-lg dark:hover:border-gray-700 transition-all duration-300">
 
-      <!-- Produit 3 -->
-<article class="bg-white rounded-2xl shadow-sm overflow-hidden
-                group hover:shadow-lg transition-shadow duration-300">
+      <div class="bg-gray-100 dark:bg-gray-800 overflow-hidden">
+        <img src="/images/produits/montre.png"
+             alt="Montre élégante"
+             class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-300">
+      </div>
 
-  <div class="bg-gray-100 overflow-hidden">
-    <img
-      src="/images/produits/montre.png"
-      alt="Montre élégante"
-      class="w-full h-64 object-cover group-hover:scale-105
-             transition-transform duration-300"
-    >
-  </div>
+      <div class="p-5">
+        <p class="text-sm text-indigo-600 dark:text-indigo-400 font-medium">
+          Accessoires
+        </p>
 
-  <div class="p-5">
-    <p class="text-sm text-indigo-600 font-medium">
-        Accessoires
-    </p>
+        <h3 class="mt-2 text-lg font-semibold text-gray-900 dark:text-white">
+          Montre minimaliste
+        </h3>
 
-    <h3 class="mt-2 text-lg font-semibold text-gray-900">
-      Montre minimaliste
-    </h3>
+        <div class="mt-4 flex justify-between items-center">
+          <span class="text-xl font-bold text-gray-900 dark:text-gray-100">79,90 €</span>
 
-    <div class="mt-4 flex justify-between items-center">
-      <span class="text-xl font-bold text-gray-900">79,90 €</span>
+          <button type="button"
+                  data-name="Montre minimaliste"
+                  data-price="79.90"
+                  class="add-to-cart bg-indigo-600 dark:bg-indigo-500 text-white px-4 py-2 rounded-lg
+                         hover:bg-indigo-700 dark:hover:bg-indigo-600 active:scale-95 transition-all duration-200 cursor-pointer">
+            Ajouter
+          </button>
+        </div>
+      </div>
+    </article>
 
-      <button 
-                data-name="Montre minimaliste"
-                data-price="79.90"
-               type="button"
-              class=" add-to-cart bg-indigo-600 text-white px-4 py-2 rounded-lg
-                     hover:bg-indigo-700 transition-colors duration-200">
-        Ajouter
-      </button>
-    </div>
-  </div>
-</article>
+    <!-- Produit 4 -->
+    <article class="bg-white dark:bg-gray-900 rounded-2xl shadow-sm dark:shadow-none
+                    border border-transparent dark:border-gray-800 overflow-hidden
+                    group hover:shadow-lg dark:hover:border-gray-700 transition-all duration-300">
 
-    <!-- Produit 4-->
-<article class="bg-white rounded-2xl shadow-sm overflow-hidden
-                group hover:shadow-lg transition-shadow duration-300">
+      <div class="bg-gray-100 dark:bg-gray-800 overflow-hidden">
+        <img src="/images/produits/shirt.png"
+             alt="Sweat-shirt beige"
+             class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-300">
+      </div>
 
-  <div class="bg-gray-100 overflow-hidden">
-    <img
-      src="/images/produits/shirt.png"
-      alt="Sweat-shirt beige"
-      class="w-full h-64 object-cover group-hover:scale-105
-             transition-transform duration-300"
-    >
-  </div>
+      <div class="p-5">
+        <p class="text-sm text-indigo-600 dark:text-indigo-400 font-medium">
+          Vêtements
+        </p>
 
-  <div class="p-5">
-    <p class="text-sm text-indigo-600 font-medium">
-      Vêtements
-    </p>
+        <h3 class="mt-2 text-lg font-semibold text-gray-900 dark:text-white">
+          Sweat-shirt confort
+        </h3>
 
-    <h3 class="mt-2 text-lg font-semibold text-gray-900">
-      Sweat-shirt confort
-    </h3>
+        <div class="mt-4 flex justify-between items-center">
+          <span class="text-xl font-bold text-gray-900 dark:text-gray-100">39,90 €</span>
 
-    <div class="mt-4 flex justify-between items-center">
-      <span class="text-xl font-bold text-gray-900">39,90 €</span>
-
-      <button type="button"
-                data-name="Sweat-shirt confort"
-                data-price="39.90"
-              class="add-to-cart bg-indigo-600 text-white px-4 py-2 rounded-lg
-                     hover:bg-indigo-700 transition-colors duration-200">
-        Ajouter
-      </button>
-    </div>
-  </div>
-</article>
-
+          <button type="button"
+                  data-name="Sweat-shirt confort"
+                  data-price="39.90"
+                  class="add-to-cart bg-indigo-600 dark:bg-indigo-500 text-white px-4 py-2 rounded-lg
+                         hover:bg-indigo-700 dark:hover:bg-indigo-600 active:scale-95 transition-all duration-200 cursor-pointer">
+            Ajouter
+          </button>
+        </div>
+      </div>
+    </article>
 
   </div>
-
 </section>
 
 <!-- Section Contact -->
@@ -431,13 +421,26 @@ menuButton.addEventListener('click', () => {
   menuButton.setAttribute('aria-expanded', isExpanded)
 })
 
+
 // Gestion du thème Light / Dark
 const themeToggle = document.querySelector('#theme-toggle')
 const themeIcon = document.querySelector('#theme-icon')
 
+// Récupérer le thème enregistré
+const savedTheme = localStorage.getItem('theme')
+
+// Appliquer le thème au chargement
+if (savedTheme === 'dark') {
+  document.documentElement.classList.add('dark')
+} else if (savedTheme === 'light') {
+  document.documentElement.classList.remove('dark')
+}
+
 const updateThemeUI = () => {
   const isDark = document.documentElement.classList.contains('dark')
+
   themeIcon.textContent = isDark ? '☀︎' : '⏾'
+
   themeToggle.setAttribute(
     'aria-label',
     isDark ? 'Activer le mode clair' : 'Activer le mode sombre'
@@ -448,7 +451,9 @@ updateThemeUI()
 
 themeToggle.addEventListener('click', () => {
   const isDark = document.documentElement.classList.toggle('dark')
+
   localStorage.setItem('theme', isDark ? 'dark' : 'light')
+
   updateThemeUI()
 })
 
